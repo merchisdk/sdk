@@ -83,6 +83,7 @@ class VariationField(sdk.python.entities.Entity):
     required = Property(bool)
     seller_product_editable = Property(bool)
     independent = Property(bool)
+    place_after_groups = Property(bool)
     show_file_preview = Property(bool)
     allow_decimal = Property(bool)
     allow_file_multiple = Property(bool)
