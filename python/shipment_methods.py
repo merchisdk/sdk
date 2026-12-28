@@ -13,6 +13,7 @@ class ShipmentMethod(sdk.python.entities.Entity):
     name = Property(str)
     shipment_service = Property(int)
     pick_up = Property(bool)
+    auto_calculate_cost = Property(bool)
     origin_address = Property(Address)
     company = Property("sdk.python.companies.Company")
     domains = Property("sdk.python.domains.Domain")
