@@ -7,6 +7,9 @@ VERSION_NUMBER = 6
 
 
 def camelize(word):
+    # JSON permits empty keys, but inflection lowercases the first character.
+    if word == "":
+        return word
     return inflection.camelize(word, uppercase_first_letter=False)
 
 
